@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda en línea de bicicletas de alta calidad para todos los ciclistas">
+  <title>Cursos Sena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabecera de la pagina es la que contiene el logo, y el navbar y los botones de ingresar o registar en caso de que no te encuentres logeado-->
+  <header class="header-main">
+    <!-- Contenedor que agrupa el logo y el titulo, para que se puedan separar luego con un space-between-->
+    <div class="header-content">
+      <img src="img/logo.png" alt="Logo Sena" id="logo" class="logo-principal">
+      <h1 class="titulo">Cursos Sena en Linea</h1>
+    </div>
+    <!-- Contenedor que agrupa el navbar y los botones de igresar y registrarse, para que se puedan separar luego con un space-between-->
+    <div class="header-content">
+      <nav class="nav">
+        <a href="index2.html">Inicio</a>
+        <a href="#productos">Cursos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <img src="img/perfil.png" alt="Logo-perfil" id="logo-perfil" class="logo-perfil">
+    </div>
+  </header>
+
+  <main>
+    <!--Titulo de la sección de cursos-->
+    <h2 class="index-font">Nuestros cursos</h2>
+    <!--Breve descripción e incentivo a inscribirse-->
+    <p class="index-font">Encuentra aquello que deseas aprender y nosostros nos encargamos de enseñarte para que puedas volar</p>
+    <!--Sección que muestra los cursos a los que se puede inscribir de forma horizontal-->
+    <div class="productos">
+      <!-- El article cumple la función de targetas o sub-contendores que muestran una muy breve descrición del curso-->
+      <article class="clase">
+        <!--Nombre del curso-->
+        <h2 class="index-font">Diseño Grafico</h2>
+        <!--Imagen ilustrativa del curso-->
+        <img src="img/diseño-grafico.jpg" alt="Diseño Grafico">
+        <!--Pequeño eslogan del curso-->
+        <p class="index-font">Transforma tu creatividad en diseños que inspiran, ¡inscríbete hoy!</p>
+        <!--boton para inscribirse-->
+        <a href="#" class="button1"><b>Ver más</b></a>
+      </article>
+
+      <article class="clase">
+        <h2 class="index-font">Reposteria</h2>
+        <img src="img/Reposteria.jpg" alt="Reposteria">
+        <p class="index-font">Endulza tu pasión y conviértela en un arte delicioso que todos disfrutarán.</p>
+        <a href="reposteria2.html" class="button1"><b>Ver más</b></a>
+      </article>
+
+      <article class="clase">
+        <h2 class="index-font">Gestión Bancaría</h2>
+        <img src="img/gestion-bancaria.jpg" alt="Gestión Bancaría">
+        <p class="index-font">Domina las finanzas y abre las puertas a tu futuro profesional.</p>
+        <a href="#" class="button1"><b>Ver más</b></a>
+      </article>
+    </div>
+  </main>
+
+    <!--Foter de la pagina, contiene información de contacto y certificados-->
+  <footer>
+    <p class="index-font">Contacto: info@sena.com | Teléfono: +(57) 601 736 60 60</p>
+    <p class="index-font">&copy; 2025 aprendizaje en linea. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

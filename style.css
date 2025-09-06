@@ -1,0 +1,257 @@
+.header-main{
+    display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.1); background: linear-gradient(to right,#7c2fe0 40%,blue); border-radius: 8px;
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; padding: 16px; display: grid; margin: 25px; gap: 16px; background: linear-gradient(280deg,rgb(41, 232, 235),rgb(142, 31, 202)); 
+}
+
+a {
+    color:black; text-decoration: none; font-weight: 600;
+}
+
+main {
+    display: grid; margin-top: 16px;
+}
+
+.index-font{
+    text-align: center; justify-self: center; color: white;
+}
+
+img {
+    width: 350px; height: 250px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.1); align-self: center; justify-self: center;
+}
+
+.productos {
+    display: grid; gap: 16px; margin-top: 16px; align-items: center; justify-items: center;
+}
+
+article {
+    background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,.1); justify-content: center; align-items: center; display: grid; min-height: 450px; max-width: 450px; background: linear-gradient(135deg,#7c2fe0,blue);
+}
+
+.logo-perfil {
+    width: 80px; height: auto; margin-right: 16px; border-radius: 50%; box-shadow: none;
+}
+
+.button {
+    text-align: center; justify-self: center; margin: 10px;
+}
+
+.button1 {
+    background: white; 
+    color: rgb(5, 126, 35); 
+    padding: 12px 12px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 12px; 
+    justify-self: center; 
+    width: 120px; 
+    border: 3px solid rgb(5, 126, 35); 
+    text-align: center;
+    margin: 10px;
+    justify-self: center;
+    align-self: center;
+}
+
+.button2 {
+    background: linear-gradient(to right, rgb(61, 2, 81),rgb(186, 50, 231)); 
+    color: white; 
+    padding: 15px 12px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 12px; 
+    justify-self: center; 
+    width: 150px; 
+    text-align: center;
+    margin: 10px;
+}
+
+p {
+    line-height: 1.5; color: white;
+}
+
+footer {
+    text-align: center; margin-top: 32px; font-size: 14px; gap: 0px; background: linear-gradient(to left,#7c2fe0 40%,blue); margin: 25px; border-radius: 8px;
+}
+
+footer p {
+    color: white;
+}
+
+.titulo {
+    color: white;;
+}
+
+.header-content {
+    display: flex; flex-direction: row; align-items: center;
+}
+
+.nav a{
+    color: white; font-size: 20px; gap: 16px; margin-right: 16px;
+}
+
+.curso {
+    background: linear-gradient(135deg,#7c2fe0,blue); align-self: center; justify-self: center; width: 80%; padding: 8px; border-radius: 8px; color: white; font-weight: 600; text-align: center; max-width: 800px; display: grid; 
+}
+
+.partes {
+    background: linear-gradient(135deg,#7c2fe0,blue); height: 100%; margin: 25px;
+}
+
+.detalles {
+    display: flex; flex-direction: row; align-items: center; justify-content: space-between; margin-top: 16px; margin-bottom: 16px;
+}
+
+.temario {
+    margin-top: 16px; 
+    text-align:left; 
+    line-height: 1.5; color: white; 
+    padding: 16px; 
+    border-radius: 8px;
+}
+
+.header-registro {
+    border-radius: 20px; display: flex; justify-content: space-between; align-items: center; padding: 20px 20px; width: 100%;
+}
+
+.contenedor {
+    border-radius: 20px; display: flex; justify-content: center; align-items: center;
+}
+
+.registro-login {
+    background: white; border-radius: 20px; margin: 0% 10%; justify-items: center; padding: 25px 50px; max-width: 1000px; box-shadow: 0 4px 12px rgba(0,0,0,.1); justify-self: center; gap: 20px; display: grid; 
+}
+
+.login-inactive {
+    color: gray; width: 300px; border-bottom: 2px solid rgb(182, 179, 179);
+}
+
+.login-active {
+    color: rgb(5, 126, 35); width: 300px; border-bottom: 3px solid rgb(5, 126, 35);
+}
+
+.formulario {
+    width: 100%; gap: 10px; display: grid; justify-items: center; align-items: center; margin-top: 25px;
+}
+
+.registro-font {
+    color: gray;
+}
+
+.style-formulario{
+    color: gray; padding: 15px 0px; width: 100%; border-radius: 15px; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin: 20px 0px; border-color: gray;
+    justify-content: center; display: flex; 
+    flex-direction: column;
+    align-content: flex-start;
+}
+
+
+.logo-principal {
+    width: 100px; height: auto; margin-right: 16px; border-radius: 50%; box-shadow: none;
+}
+
+.check {
+    width: 120px; height: auto; border-radius: 50%; box-shadow: none; margin-bottom: 10px;
+}
+
+
+#logo-verde {
+    width: 70px; height: auto; margin-right: 16px; border-radius: 50%; box-shadow: none;
+}
+
+@media (min-width: 1200px) {
+    .productos { grid-template-columns: repeat(3, 1fr);}
+}
+
+.modal {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  transition: all 500ms ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Mostrar la ventana modal cuando el checkbox está activado */
+#btn-modal:checked ~ .modal {
+  opacity: 1;
+  visibility: visible;
+}
+
+.contenedor-modal {
+  width: 400px;
+  height: 300px;
+  margin: auto;
+  background: #fff;
+  box-shadow: 1px 7px 25px rgba(0, 0, 0, 0.6);
+  transition: all 500ms ease;
+  position: relative;
+  transform: translateY(-30%);
+  justify-content: center;
+  justify-items: center;
+}
+
+/* Animación de aparición */
+#btn-modal:checked ~ .modal .contenedor-modal {
+  transform: translateY(0%);
+}
+
+.contenedor-modal header {
+  padding: 10px;
+  background: #db8046;
+  color: #fff;
+  width: 95%;
+}
+
+.contenedor-modal label {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contenido {
+  width: 100%;
+  padding: 10px;
+  justify-content: center;
+  justify-items: center;
+}
+
+.contenido h3 {
+  margin-bottom: 10px;
+}
+
+.contenido p {
+  margin-bottom: 7px;
+}
+
+#btn-modal {
+  display: none;
+}
+
+/* Botón para abrir el modal */
+.lbl-modal {
+    background: #fff;
+    padding: 12px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: rgb(5, 126, 35); 
+    font-size: 12px; 
+    justify-self: center; 
+    width: 120px; 
+    border: 3px solid rgb(5, 126, 35); 
+    text-align: center;
+    margin: 10px;
+}

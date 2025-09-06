@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda en línea de bicicletas de alta calidad para todos los ciclistas">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Contenedor de fondo blanco que mostrar un formulario para ingresar-->
+    <div class="registro-login">
+        <div class="header-registro">
+            <!--Se podría decir que es la cabecera, tiene el logo junto a un boton para regresar al incio-->
+            <a href="index.html" class="registro-font">Regresar al inicio</a>
+            <img src="img/logo-verde.png" alt="Logo Sena" id="logo-verde">
+        </div>
+        <!--una especie de navbar que te permite navegar entre la pagina de registro y la de login-->
+        <div class="contenedor">
+                <a href="login.html" class="login-active">Iniciar sección</a>
+                <a href="registro.html" class="login-inactive">Registrarse</a>
+        </div>
+        <!--Formulario donde diligenciar tu información y poder registrarse-->
+        <form class="formulario">Para verificar tu identidad ingresa los datos solicitados de tu documento.
+            <!--Un combobox con diferentes opciones de tipo de documento-->
+            <select id="tipo-documento" class="style-formulario">
+                <option selected disabled>  Documento de identidad</option>
+                <option value="C.C">Cedula de ciudadania</option>
+                <option value="T.I">Targeta de identidad</option>
+                <option value="C.E">Cedula de extranjeria</option>
+            </select>
+            <input id="num-documeto" class="style-formulario" placeholder="  Número de documento">
+            <input id="password" class="style-formulario" placeholder="  Contraseña" type="password">
+            <!--Boton para registrarse-->
+            <a href="index2.html" class="button1"><b>Ingresar</b></a>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso Reposteria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabecera de la pagina es la que contiene el logo, y el navbar y los botones de ingresar o registar en caso de que no te encuentres logeado-->
+  <header class="header-main">
+    <!-- Contenedor que agrupa el logo y el titulo, para que se puedan separar luego con un space-between-->
+    <div class="header-content">
+      <img src="img/logo.png" alt="Logo Sena" id="logo" class="logo-principal">
+      <h1 class="titulo">Cursos Sena en Linea</h1>
+    </div>
+    <!-- Contenedor que agrupa el navbar y los botones de igresar y registrarse, para que se puedan separar luego con un space-between-->
+    <div class="header-content">
+      <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="#productos">Cursos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="login.html" class="button1"><b>Ingresar</b></a>
+      <a href="registro.html" class="button2"><b>Registrarse</b></a>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="index-font">Curso de reposteria</h2>
+    <!--contenedor que mostrara toda la información relevante del curso junto al boton para inscribirse-->
+    <div class="curso">
+      <!--Titulo del curso-->
+      <h3>Reposteria</h3>
+      <!--Imagen representativa del curso-->
+      <img src="img/Reposteria.jpg" alt="Reposteria">
+      <!--Descricción breve del curso junto a los requisitos-->
+      <p>Curso presencial de 6 semanas, se requiere que traigas tus utencilios y materiales de cocina, pensado para
+        personas sin experiencia previa.</p>
+      <!--Contendor que luego contenedra dos divs extra que muestra más información del curso-->
+      <div class="detalles">
+        <!--Información extra del curso-->
+        <div class="partes">
+          Descripción:
+          <ul class="temario">
+            <li>Instructor: David Marquez</li>
+            <li>Certificado de elaboración de postres</li>
+            <li>Conoceras a grandes empresarios de la industria</li>
+            <li>Fecha de inicio: 30/08/2025</li>
+            <li>Fecha de Finalización 11/10/2025</li>
+          </ul>
+        </div>
+        <!--Temario del curso-->
+        <div class="partes">
+          Temario:
+          <ul class="temario">
+            <li>Semana 1: Introducción a la repostería</li>
+            <li>Semana 2: Técnicas básicas de horneado</li>
+            <li>Semana 3: Decoración de pasteles y cupcakes</li>
+            <li>Semana 4: Postres internacionales</li>
+            <li>Semana 5: Repostería saludable</li>
+            <li>Semana 6: Proyecto final y presentación</li>
+          </ul>
+        </div>
+      </div>
+      <!--Boton para inscribirse, solo funciona si se encuentra inscrito-->
+      <!-- <a href="login.html" class="button1"><b>Inscribirse</b></a> -->
+      <input type="checkbox" id="btn-modal">
+      <label for="btn-modal" class="lbl-modal"><b>Incribirse</b></label>
+      <div class="modal">
+          <div class="contenedor-modal">
+                  <header>Acción denegada</header>
+                  <label for="btn-modal">X</label>
+              <div class="contenido">
+                  <h3 style="color: black;">inicia sesión para inscribirte a un curso</h3>
+                  <img src="img/equis.png" alt="acción denegada" class="check">
+                  <!-- <p style="color: black;">Ahora puedes iniciar sección para inscibirte a uno de nuestros cursos</p> -->
+                  
+              </div>
+              <a href="login.html" class="button1"><b>Iniciar Sesión</b></a>
+          </div>
+      </div>
+    </div>
+  </main>
+  <!--Foter de la pagina, contiene información de contacto y certificados-->
+  <footer>
+    <p>Contacto: info@sena.com | Teléfono: +(57) 601 736 60 60</p>
+    <p>&copy; 2025 aprendizaje en linea. Todos los derechos reservados.</p>
+  </footer>
+</body>
+
+</html>
